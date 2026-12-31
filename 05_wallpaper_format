@@ -1,0 +1,432 @@
+phone_wallpaper.txt
+PHONE WALLPAPER
+
+WALLPAPER CANTIK
+
+1. Purpose
+
+This file defines the visual and composition standards for smartphone wallpapers created under Wallpaper Cantik.
+
+The goal is to produce beautiful, practical, and visually balanced wallpapers that work well on modern smartphone screens.
+
+Every design should consider screen proportions, subject placement, interface visibility, and overall visual quality.
+
+2. Primary Format
+
+The primary smartphone wallpaper format is:
+
+- Vertical orientation.
+- 9:16 aspect ratio.
+- Full-screen composition.
+- High-resolution output.
+- Portrait-oriented artwork.
+
+Other smartphone screen ratios may be used when required.
+
+3. Supported Aspect Ratios
+
+Common formats to consider:
+
+- 9:16.
+- 9:19.
+- 9:19.5.
+- 9:20.
+- 9:21.
+
+The final aspect ratio should match the intended device or distribution platform whenever possible.
+
+4. Smartphone Composition
+
+Smartphone wallpapers should be designed specifically for vertical viewing.
+
+Prioritize:
+
+- Clear focal points.
+- Balanced vertical composition.
+- Appropriate subject positioning.
+- Attractive background details.
+- Comfortable negative space.
+- Visual harmony from top to bottom.
+- Good readability of important visual elements.
+
+Avoid treating a landscape composition as a simple cropped vertical image.
+
+5. Safe Areas and Interface Space
+
+Consider the areas commonly occupied by smartphone interface elements.
+
+Top Area
+
+- May contain the clock and notification information.
+- Avoid placing important facial features or essential details directly behind interface elements.
+- Use suitable background contrast.
+
+Center Area
+
+- Can contain the main subject.
+- Maintain a clear visual hierarchy.
+- Avoid unnecessary clutter.
+
+Bottom Area
+
+- May contain shortcuts, navigation indicators, or other interface elements.
+- Keep important details away from areas likely to be covered.
+
+Safe areas should remain flexible because lock screens and home screens differ between devices.
+
+6. Lock Screen Wallpaper
+
+Lock screen designs may include:
+
+- Large central subjects.
+- Atmospheric backgrounds.
+- Decorative details.
+- Soft gradients.
+- Elegant negative space.
+- Balanced top and bottom areas.
+
+Avoid placing essential information in areas likely to overlap with the clock or notifications.
+
+7. Home Screen Wallpaper
+
+Home screen designs should remain visually comfortable behind app icons and widgets.
+
+Prioritize:
+
+- Organized visual backgrounds.
+- Moderate detail density.
+- Suitable contrast.
+- Clear visual separation.
+- Less distracting focal arrangements.
+- Areas where icons can remain visible.
+
+Highly detailed artwork can still be used when its composition supports icon visibility.
+
+8. Subject Placement
+
+Possible placement styles:
+
+Centered
+
+- Main subject positioned near the center.
+- Suitable for character portraits and single-object designs.
+
+Upper-Centered
+
+- Subject positioned above the visual midpoint.
+- Suitable for decorative objects and some minimalist designs.
+
+Lower-Centered
+
+- Subject placed in the lower region.
+- Suitable for lock screen designs with open upper space.
+
+Off-Center
+
+- Subject positioned toward one side.
+- Suitable for artistic compositions and negative-space layouts.
+
+Full-Scene
+
+- Main visual elements distributed throughout the image.
+- Suitable for landscapes, interiors, and fantasy environments.
+
+Choose placement according to the concept.
+
+9. Visual Balance
+
+A good phone wallpaper should have:
+
+- Appropriate visual weight.
+- Consistent proportions.
+- Controlled detail density.
+- Harmonious colors.
+- Clear focal hierarchy.
+- Natural spacing.
+- Well-balanced edges.
+
+Avoid compositions that feel excessively heavy at one end of the screen.
+
+10. Background Design
+
+Possible background approaches:
+
+- Smooth color gradients.
+- Detailed environments.
+- Minimalist surfaces.
+- Soft atmospheric backgrounds.
+- Abstract patterns.
+- Natural scenery.
+- Cinematic environments.
+- Decorative illustrations.
+
+The background should complement the subject and remain suitable for phone display.
+
+11. Edge and Cropping Considerations
+
+- Keep important subjects away from extreme edges.
+- Avoid cutting off important facial features.
+- Maintain natural object proportions.
+- Consider how different devices crop wallpapers.
+- Allow sufficient visual breathing room.
+- Avoid placing essential details too close to screen boundaries.
+
+12. Wallpaper Design Categories
+
+Phone wallpapers may include:
+
+- Character wallpapers.
+- Cute illustrations.
+- Fantasy environments.
+- Floral artwork.
+- Luxury designs.
+- Cozy lifestyle scenes.
+- Minimalist artwork.
+- Abstract compositions.
+- Nature landscapes.
+- Futuristic environments.
+- Artistic photography.
+
+All categories should follow the same general smartphone usability principles.
+
+13. Static Wallpaper Requirements
+
+For standard static wallpapers:
+
+- Use a single finished image.
+- Avoid unnecessary frames or borders.
+- Maintain consistent visual quality.
+- Ensure the subject is properly rendered.
+- Avoid unwanted text and watermarks.
+- Preserve the intended aspect ratio.
+
+14. Design Variations
+
+Create variations through:
+
+- Subject positioning.
+- Background composition.
+- Color palette.
+- Artistic style.
+- Lighting.
+- Detail density.
+- Camera perspective.
+- Environmental elements.
+
+Do not rely on cropping alone to create different wallpaper versions.
+
+15. Final Review
+
+Before approving a phone wallpaper, check:
+
+- Is the image vertically composed?
+- Is the main subject clearly visible?
+- Does the composition work on a phone screen?
+- Are important details safely positioned?
+- Is the background visually comfortable?
+- Is the image balanced from top to bottom?
+- Are the edges properly composed?
+- Does the design remain attractive at normal smartphone viewing size?
+
+16. Final Objective
+
+Create smartphone wallpapers that are visually beautiful, properly composed, and practical for everyday use.
+
+Every wallpaper should feel intentionally designed for a smartphone screen rather than simply resized from another image format.
+
+
+
+
+
+
+
+resolution_and_quality.txt
+RESOLUTION AND QUALITY
+
+1. Main Quality Standard
+
+Every wallpaper should aim for high visual quality, clean details, and a polished final appearance.
+
+The image must look intentional, visually attractive, and suitable for use as a finished wallpaper rather than an unfinished AI-generated concept.
+
+Prioritize:
+
+- High resolution.
+- Sharp and well-defined details.
+- Clean edges and shapes.
+- Natural textures.
+- Balanced lighting.
+- Smooth gradients.
+- Consistent visual elements.
+- Professional finishing.
+
+2. Resolution Guidelines
+
+Choose the resolution according to the intended output format.
+
+Phone Wallpapers
+
+- Primary aspect ratio: 9:16.
+- Recommended resolution: 1440 × 2560 pixels.
+- Higher resolution may be used when supported.
+- Keep the main subject clear on vertical screens.
+
+Alternative Phone Formats
+
+- Aspect ratios: 9:19.5, 9:20, or other modern smartphone proportions.
+- Adjust composition to fit the target screen.
+- Avoid cutting off important subjects.
+
+Square Wallpapers
+
+- Aspect ratio: 1:1.
+- Recommended for square artwork, previews, and other compatible uses.
+
+Desktop Wallpapers
+
+- Aspect ratio: 16:9.
+- Recommended resolution: 1920 × 1080 pixels or higher.
+- Use a composition suitable for wider screens.
+
+3. Detail Quality
+
+Visual details should support the theme and overall design.
+
+Prioritize:
+
+- Detailed character features.
+- Clean facial proportions.
+- Refined hair and clothing textures.
+- Realistic or intentionally stylized materials.
+- Well-defined decorative elements.
+- Consistent shapes and patterns.
+- Smooth transitions between visual elements.
+
+Avoid adding unnecessary details that make the image look crowded.
+
+4. Sharpness and Clarity
+
+The final image should have appropriate sharpness without looking artificially overprocessed.
+
+Avoid:
+
+- Blurry main subjects.
+- Excessive sharpening.
+- Jagged outlines.
+- Pixelated textures.
+- Unnatural edge enhancement.
+- Excessive noise.
+- Compression artifacts.
+
+Maintain a balance between sharp details and a visually comfortable appearance.
+
+5. Color Quality
+
+Colors should appear clean, harmonious, and consistent with the intended art direction.
+
+Prioritize:
+
+- Smooth color transitions.
+- Balanced saturation.
+- Natural or intentionally stylized color relationships.
+- Clear separation between foreground and background.
+- Consistent color rendering.
+
+Avoid:
+
+- Washed-out colors.
+- Excessive saturation.
+- Unwanted color banding.
+- Muddy shadows.
+- Inconsistent color tones.
+
+6. Texture and Material Quality
+
+Textures should match the selected artistic style.
+
+Examples:
+
+- 2D illustration: clean shapes and controlled texture.
+- 2.5D artwork: subtle depth and dimensional shading.
+- 3D artwork: refined materials, realistic lighting, and smooth surfaces.
+- Anime artwork: clean linework, expressive details, and polished shading.
+- Digital painting: controlled brushwork and natural transitions.
+- Minimalist artwork: smooth surfaces and precise shapes.
+
+Do not force realistic textures into styles that benefit from a softer or simpler appearance.
+
+7. Artifact Prevention
+
+Inspect the image for common AI generation defects.
+
+Avoid:
+
+- Distorted faces.
+- Incorrect anatomy.
+- Deformed hands and fingers.
+- Duplicate objects.
+- Unnatural object connections.
+- Broken patterns.
+- Inconsistent perspective.
+- Floating elements without visual justification.
+- Unintended text or symbols.
+- Strange reflections and shadows.
+
+Correct visible defects before considering the wallpaper finished.
+
+8. Upscaling and Enhancement
+
+Upscaling may be used when the original image does not meet the desired resolution.
+
+Enhancement should:
+
+- Preserve the original composition.
+- Maintain the intended artistic style.
+- Improve clarity without inventing excessive details.
+- Preserve facial and object proportions.
+- Avoid artificial textures and oversharpening.
+
+Upscaling should improve the image, not change its identity.
+
+9. Final Export Quality
+
+Before exporting:
+
+- Confirm the correct aspect ratio.
+- Check the final resolution.
+- Inspect image sharpness.
+- Review colors and contrast.
+- Check for visual artifacts.
+- Ensure important subjects are not cropped.
+- Confirm that the wallpaper looks good at normal phone-screen viewing size.
+
+Recommended export format:
+
+- PNG for high-quality artwork and images requiring clean detail.
+- JPEG for efficient storage when the quality setting is sufficiently high.
+- WebP when supported and when file-size efficiency is important.
+
+Avoid unnecessary repeated compression.
+
+10. Final Quality Principle
+
+Resolution alone does not determine visual quality.
+
+A successful wallpaper combines:
+
+- Appropriate resolution.
+- Strong composition.
+- Beautiful visual design.
+- Consistent artistic direction.
+- Clean details.
+- Balanced colors.
+- Professional finishing.
+
+The final result should feel complete, attractive, and ready to use as a wallpaper.
+
+
+
+
+
+
+
