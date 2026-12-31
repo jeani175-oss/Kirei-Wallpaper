@@ -1,0 +1,1225 @@
+prompt_structure.txt
+PROMPT STRUCTURE
+
+WALLPAPER CANTIK
+
+1. Purpose
+
+This file defines the standard structure for writing AI image-generation prompts for Wallpaper Cantik.
+
+The goal is to create prompts that are clear, descriptive, visually specific, and adaptable to different wallpaper concepts.
+
+Prompts should communicate the intended visual result without unnecessary repetition or excessive descriptions.
+
+2. Core Prompt Structure
+
+A complete wallpaper prompt may contain the following elements:
+
+1. Main subject.
+2. Subject description.
+3. Artistic style.
+4. Visual concept.
+5. Color palette.
+6. Composition.
+7. Environment or background.
+8. Lighting and atmosphere.
+9. Materials and textures.
+10. Important visual details.
+11. Image quality.
+12. Aspect ratio and intended format.
+
+Not every prompt requires all elements. Include only the details that meaningfully improve the result.
+
+3. Main Subject
+
+Clearly identify the primary subject.
+
+Examples:
+
+- A beautiful pink butterfly.
+- An elegant perfume bottle.
+- A cute anime girl.
+- A luxurious floral arrangement.
+- A dreamy fantasy castle.
+- A collection of colorful glass ornaments.
+- A cozy bedroom beside a rainy window.
+- An abstract 3D sculpture.
+
+Avoid vague descriptions when a specific subject is intended.
+
+4. Subject Description
+
+Describe the important characteristics of the subject.
+
+Depending on the concept, include:
+
+- Shape.
+- Size.
+- Color.
+- Appearance.
+- Position.
+- Pose.
+- Expression.
+- Clothing.
+- Accessories.
+- Material.
+- Distinctive features.
+
+Use details that make the subject recognizable and visually interesting.
+
+5. Artistic Style
+
+Specify the desired visual style when necessary.
+
+Examples:
+
+- Premium 2D illustration.
+- Detailed anime artwork.
+- Soft watercolor painting.
+- High-quality 3D rendering.
+- Semi-realistic digital painting.
+- Photorealistic photography.
+- Cute kawaii illustration.
+- Stylized clay artwork.
+- Elegant editorial illustration.
+- Surreal digital art.
+
+Avoid combining incompatible styles unless an intentional mixed-media appearance is desired.
+
+6. Visual Concept
+
+Explain the overall creative direction.
+
+Examples:
+
+- A dreamy and romantic aesthetic.
+- A luxurious and sophisticated presentation.
+- A cute and playful visual atmosphere.
+- A peaceful and cozy environment.
+- A mysterious fantasy world.
+- A clean and modern artistic composition.
+- A colorful and imaginative design.
+
+The concept should establish a recognizable visual identity.
+
+7. Color Palette
+
+Specify the dominant colors and supporting accents.
+
+Examples:
+
+- Dusty pink, cream, and champagne gold.
+- Deep navy, silver, and icy blue.
+- Lavender, pale purple, and soft white.
+- Chocolate brown, caramel, and warm beige.
+- Emerald green, ivory, and antique gold.
+
+Describe color relationships rather than listing too many unrelated colors.
+
+8. Composition
+
+Explain how the subject and supporting elements should be arranged.
+
+Possible directions:
+
+- Centered composition.
+- Off-center composition.
+- Close-up framing.
+- Full-scene composition.
+- Symmetrical arrangement.
+- Asymmetrical arrangement.
+- Layered composition.
+- Floating object arrangement.
+- Minimalist composition.
+- Editorial-style composition.
+
+Consider the visual hierarchy and available negative space.
+
+9. Background and Environment
+
+Describe the setting that supports the subject.
+
+Examples:
+
+- A soft pastel gradient background.
+- A luxurious marble surface.
+- A dreamy flower garden.
+- A cozy bedroom interior.
+- A dark cinematic environment.
+- A minimalist studio background.
+- A beautiful fantasy landscape.
+- A softly illuminated architectural space.
+
+The background should complement the main subject.
+
+10. Lighting and Atmosphere
+
+Specify lighting according to the intended mood.
+
+Examples:
+
+- Soft diffused lighting.
+- Warm golden-hour sunlight.
+- Cinematic directional lighting.
+- Gentle ambient illumination.
+- Dramatic studio lighting.
+- Subtle rim lighting.
+- Natural window light.
+- Magical glowing illumination.
+
+Lighting should reveal the subject's shape, texture, and visual depth.
+
+11. Materials and Textures
+
+When relevant, describe the materials accurately.
+
+Examples:
+
+- Smooth glossy glass.
+- Soft satin fabric.
+- Polished gold.
+- Delicate porcelain.
+- Transparent crystal.
+- Matte ceramic.
+- Natural wood.
+- Velvet surfaces.
+- Fine paper texture.
+- Iridescent material.
+
+Material descriptions are especially important for 3D and photorealistic designs.
+
+12. Important Visual Details
+
+Add distinctive details that make the artwork more appealing.
+
+Examples:
+
+- Delicate flower petals.
+- Fine decorative patterns.
+- Tiny sparkling highlights.
+- Soft fabric folds.
+- Realistic reflections.
+- Beautifully detailed eyes.
+- Subtle surface textures.
+- Carefully arranged accessories.
+
+Prioritize details that strengthen the main concept.
+
+13. Image Quality and Rendering
+
+Use suitable quality descriptions.
+
+Examples:
+
+- Highly detailed artwork.
+- Refined visual execution.
+- Clean and polished rendering.
+- Beautiful material definition.
+- Accurate proportions.
+- Smooth color transitions.
+- Balanced lighting.
+- Crisp subject details.
+
+Quality terms should support specific visual instructions rather than replace them.
+
+14. Wallpaper Format
+
+Specify the intended format when relevant.
+
+Primary format:
+
+- Vertical 9:16 smartphone wallpaper.
+
+Additional formats:
+
+- 9:19.5.
+- 9:20.
+- 3:4.
+- 1:1.
+- 16:9.
+
+Consider:
+
+- Phone screen proportions.
+- Subject placement.
+- Negative space.
+- Important interface areas.
+- Safe margins.
+- Overall visual balance.
+
+15. Recommended Prompt Writing Order
+
+A practical order for constructing prompts:
+
+Subject → Description → Artistic Style → Concept → Color Palette → Composition → Background → Lighting → Materials → Details → Quality → Format
+
+This order provides a useful foundation but should remain flexible.
+
+16. Prompt Writing Principles
+
+- Be specific about the main subject.
+- Use natural and understandable descriptions.
+- Prioritize the most important visual information.
+- Avoid contradictory instructions.
+- Avoid unnecessary adjectives.
+- Keep the color palette coherent.
+- Describe composition clearly.
+- Match lighting to the intended atmosphere.
+- Use material descriptions when relevant.
+- Include the intended image format.
+- Allow artistic freedom where appropriate.
+
+17. Prompt Length and Flexibility
+
+Prompt length should depend on the complexity of the design.
+
+Simple Concepts
+Use concise prompts with a clear subject, style, colors, and composition.
+
+Detailed Concepts
+Include additional information about the environment, materials, lighting, and distinctive visual elements.
+
+Complex Artwork
+Use carefully organized descriptions to communicate multiple subjects, layers, and environmental details.
+
+Longer prompts are not automatically better. Clarity and relevance are more important.
+
+18. Final Prompt Structure Template
+
+Main subject:
+[Describe the primary subject.]
+
+Subject details:
+[Describe appearance, shape, pose, colors, and distinctive features.]
+
+Artistic style:
+[Specify the visual medium and rendering approach.]
+
+Visual concept:
+[Describe the overall creative direction.]
+
+Color palette:
+[Specify dominant colors and supporting accents.]
+
+Composition:
+[Explain framing, placement, hierarchy, and negative space.]
+
+Background:
+[Describe the environment or background.]
+
+Lighting:
+[Specify lighting and atmosphere.]
+
+Materials and textures:
+[Describe relevant surfaces and materials.]
+
+Additional details:
+[Include important decorative or visual elements.]
+
+Quality:
+[Describe the desired rendering quality.]
+
+Format:
+[Specify aspect ratio and intended wallpaper use.]
+
+19. Final Objective
+
+Every Wallpaper Cantik prompt should translate a creative idea into clear visual instructions.
+
+The structure should provide consistency without limiting artistic freedom.
+
+Adapt the prompt to the subject, style, and intended visual result rather than forcing every design into an identical formula.
+
+
+
+
+
+
+visual_details.txt
+VISUAL DETAILS
+
+WALLPAPER CANTIK
+
+1. Purpose
+
+This file defines how to describe visual details when creating AI image-generation prompts for Wallpaper Cantik.
+
+The objective is to produce attractive, distinctive, polished, and visually rich artwork through meaningful descriptions.
+
+Visual details should strengthen the main concept rather than create unnecessary complexity.
+
+2. Main Subject Details
+
+Describe the primary subject according to its characteristics.
+
+Possible details:
+
+- Shape and silhouette.
+- Proportions.
+- Size and scale.
+- Surface appearance.
+- Color distribution.
+- Position and orientation.
+- Distinctive features.
+- Expression and pose.
+- Decorative elements.
+
+The subject should remain visually recognizable and consistent.
+
+3. Shape and Form
+
+Use shape descriptions to establish the visual identity of an object.
+
+Examples:
+
+- Rounded and delicate forms.
+- Elegant elongated silhouettes.
+- Soft organic curves.
+- Geometric structures.
+- Sculptural proportions.
+- Intricate symmetrical shapes.
+- Irregular natural forms.
+- Smooth flowing contours.
+
+Choose descriptions that match the intended subject.
+
+4. Color Details
+
+Describe colors with enough precision to guide the image generation.
+
+Possible characteristics:
+
+- Dominant colors.
+- Secondary colors.
+- Accent colors.
+- Warm or cool undertones.
+- Saturation.
+- Brightness.
+- Color gradients.
+- Color transitions.
+- Contrast.
+- Harmonious color relationships.
+
+Examples:
+
+- Deep rose pink with subtle burgundy undertones.
+- Soft lavender transitioning into pale blue.
+- Warm ivory with delicate champagne accents.
+- Rich emerald green contrasted with muted gold.
+- Dark chocolate brown with caramel highlights.
+
+Avoid introducing too many competing colors without a clear artistic purpose.
+
+5. Surface Materials
+
+Describe the appearance and physical qualities of materials.
+
+Glossy Materials
+
+- Smooth reflective surfaces.
+- Polished glass.
+- Glossy ceramic.
+- Shiny metallic finishes.
+
+Matte Materials
+
+- Soft matte surfaces.
+- Powder-coated finishes.
+- Matte ceramic.
+- Smooth clay.
+
+Transparent Materials
+
+- Clear glass.
+- Translucent crystal.
+- Frosted glass.
+- Transparent resin.
+
+Soft Materials
+
+- Velvet.
+- Satin.
+- Silk.
+- Cotton.
+- Plush fabric.
+
+Natural Materials
+
+- Wood grain.
+- Stone.
+- Marble.
+- Sand.
+- Natural leaves.
+
+Material descriptions should match the intended rendering style.
+
+6. Texture Details
+
+Possible textures:
+
+- Fine surface grain.
+- Delicate fabric folds.
+- Natural petal texture.
+- Detailed wood grain.
+- Soft paper texture.
+- Subtle metallic brushing.
+- Intricate embroidery.
+- Fine crystalline patterns.
+- Organic surface variations.
+- Smooth sculpted surfaces.
+
+Textures should be visible enough to enhance the artwork without overwhelming it.
+
+7. Lighting Details
+
+Describe how light interacts with the subject and environment.
+
+Possible details:
+
+- Soft highlights.
+- Directional shadows.
+- Gentle reflections.
+- Diffused illumination.
+- Rim lighting.
+- Ambient light.
+- Backlighting.
+- Subsurface scattering.
+- Volumetric light.
+- Refraction through glass.
+- Controlled specular highlights.
+
+Lighting should be appropriate for the material and artistic style.
+
+8. Depth and Dimension
+
+Use depth descriptions to create spatial interest.
+
+Explore:
+
+- Foreground elements.
+- Midground subjects.
+- Background scenery.
+- Overlapping objects.
+- Atmospheric depth.
+- Perspective.
+- Layered compositions.
+- Shallow depth of field.
+- Three-dimensional volume.
+
+Avoid unnecessary blur or artificial depth effects.
+
+9. Decorative Details
+
+Possible decorative elements:
+
+- Pearls.
+- Ribbons.
+- Bows.
+- Small flowers.
+- Crystals.
+- Gemstones.
+- Delicate ornaments.
+- Fine patterns.
+- Decorative borders.
+- Floating petals.
+- Subtle sparkles.
+
+Use decorations selectively according to the theme.
+
+10. Character Details
+
+When a character is present, describe relevant features.
+
+Possible details:
+
+- Hairstyle.
+- Hair length.
+- Hair texture.
+- Eye shape and color.
+- Facial features.
+- Skin appearance.
+- Clothing.
+- Accessories.
+- Pose.
+- Expression.
+- Body proportions.
+
+Maintain consistency between the character's appearance and the selected art style.
+
+11. Facial and Eye Details
+
+For character-focused artwork, consider:
+
+- Natural facial proportions.
+- Expressive eyes.
+- Clean eye shapes.
+- Detailed irises.
+- Subtle eyelashes.
+- Natural-looking expressions.
+- Carefully rendered lips.
+- Consistent facial structure.
+
+Avoid overly exaggerated details unless the chosen style requires them.
+
+12. Floral and Nature Details
+
+For flowers and natural subjects, consider:
+
+- Petal shapes.
+- Petal layering.
+- Leaf structures.
+- Stem proportions.
+- Botanical details.
+- Natural color variations.
+- Delicate veins.
+- Organic growth patterns.
+- Water droplets.
+- Natural imperfections.
+
+Preserve the visual characteristics of the intended plant or flower.
+
+13. Background Details
+
+Background elements may include:
+
+- Soft gradients.
+- Architectural structures.
+- Natural scenery.
+- Decorative patterns.
+- Environmental objects.
+- Atmospheric particles.
+- Distant silhouettes.
+- Subtle textures.
+- Environmental lighting.
+
+The background should support the subject and maintain appropriate visual hierarchy.
+
+14. Micro Details
+
+Small details can make artwork feel more polished.
+
+Examples:
+
+- Tiny highlights.
+- Fine engraved patterns.
+- Delicate stitching.
+- Small reflections.
+- Subtle surface imperfections.
+- Thin decorative lines.
+- Fine hair strands.
+- Small botanical veins.
+- Precise object edges.
+
+Use micro details only where they can be appreciated at the intended display size.
+
+15. Visual Effects
+
+Possible effects:
+
+- Soft glow.
+- Light bloom.
+- Subtle sparkle.
+- Holographic reflections.
+- Iridescence.
+- Glass refraction.
+- Floating particles.
+- Gentle light rays.
+- Atmospheric haze.
+- Controlled motion blur.
+
+Effects should enhance the artwork rather than become its main subject unless the concept specifically requires them.
+
+16. Composition and Detail Placement
+
+Visual details should be distributed intentionally.
+
+Consider:
+
+- Main focal point.
+- Secondary focal points.
+- Detail density.
+- Negative space.
+- Foreground and background balance.
+- Edge spacing.
+- Visual flow.
+- Subject visibility.
+
+Keep the most important details around the intended focal area.
+
+17. Detail Density
+
+Choose the appropriate level of visual complexity.
+
+Minimal
+
+- Few visual elements.
+- Clean shapes.
+- Simple materials.
+- Generous negative space.
+
+Balanced
+
+- Clear focal subject.
+- Supporting details.
+- Moderate texture.
+- Controlled decoration.
+
+Highly Detailed
+
+- Complex materials.
+- Rich environmental details.
+- Intricate surfaces.
+- Multiple visual layers.
+
+High detail should not automatically mean visual clutter.
+
+18. Style-Specific Detail Selection
+
+Match the detail descriptions to the chosen artistic style.
+
+2D Illustration
+Focus on clean shapes, line quality, color blocks, and controlled shading.
+
+2.5D Artwork
+Focus on layered depth, dimensional lighting, and subtle shadows.
+
+3D Rendering
+Focus on geometry, materials, reflections, shadows, and realistic volume.
+
+Anime Artwork
+Focus on character features, linework, expressive eyes, hair details, and stylized shading.
+
+Photorealism
+Focus on believable materials, natural imperfections, accurate lighting, and realistic proportions.
+
+Watercolor
+Focus on pigment variation, soft edges, paper texture, and organic color blending.
+
+19. Visual Detail Writing Principles
+
+- Describe details that are relevant to the subject.
+- Use precise visual language.
+- Prioritize important characteristics.
+- Avoid repeating the same adjectives.
+- Keep materials visually consistent.
+- Maintain coherent lighting.
+- Avoid contradictory color instructions.
+- Use details to support the focal point.
+- Balance complexity and simplicity.
+- Consider how details appear on a smartphone screen.
+
+20. Final Objective
+
+Visual details should make each Wallpaper Cantik design more distinctive, beautiful, and carefully executed.
+
+The goal is not to include as many details as possible.
+
+The goal is to select the right details, place them correctly, and make every visual element contribute to the overall artwork.
+
+
+
+
+
+
+negative_prompt.txt
+NEGATIVE PROMPT
+
+WALLPAPER CANTIK
+
+1. Purpose
+
+This file defines negative prompt guidelines for AI image generation.
+
+Negative prompts are used to reduce unwanted visual elements, rendering problems, inconsistencies, and quality issues.
+
+The goal is to maintain clean, attractive, coherent, and polished wallpaper designs.
+
+Negative prompts should be adapted to each concept and image-generation model.
+
+2. General Visual Quality
+
+Possible negative prompt terms:
+
+- Low quality.
+- Low resolution.
+- Blurry image.
+- Poorly rendered details.
+- Unfinished appearance.
+- Excessive noise.
+- Pixelation.
+- Compression artifacts.
+- Poor visual clarity.
+- Distorted shapes.
+- Inconsistent details.
+
+Use only relevant terms for the selected image model.
+
+3. Composition Problems
+
+Avoid:
+
+- Cluttered composition.
+- Poor visual hierarchy.
+- Random object placement.
+- Unbalanced framing.
+- Unnecessary decorations.
+- Overlapping focal subjects.
+- Awkward cropping.
+- Excessive visual density.
+- Unintentional empty areas.
+- Distracting background elements.
+
+Preserve intentional negative space and the desired composition.
+
+4. Anatomical Problems
+
+For human characters, possible negative prompt terms:
+
+- Deformed anatomy.
+- Distorted body proportions.
+- Extra limbs.
+- Missing limbs.
+- Extra fingers.
+- Missing fingers.
+- Deformed hands.
+- Distorted facial features.
+- Asymmetrical eyes.
+- Unnatural joints.
+- Broken poses.
+- Duplicated body parts.
+
+Do not use anatomy-related restrictions for artwork that does not contain people.
+
+5. Face and Character Problems
+
+When relevant, avoid:
+
+- Distorted face.
+- Unnatural eyes.
+- Misaligned facial features.
+- Asymmetrical pupils.
+- Unnatural smile.
+- Poor facial proportions.
+- Deformed ears.
+- Inconsistent character appearance.
+- Unwanted facial expressions.
+- Unintended hairstyle changes.
+
+Keep character-specific restrictions appropriate to the selected art style.
+
+6. Object and Material Problems
+
+Possible negative prompt terms:
+
+- Deformed objects.
+- Incorrect proportions.
+- Broken geometry.
+- Unnatural reflections.
+- Poor material definition.
+- Distorted surfaces.
+- Floating objects.
+- Unwanted object duplication.
+- Inconsistent perspective.
+- Unrealistic object placement.
+
+For 3D and photorealistic designs, pay particular attention to material and structural accuracy.
+
+7. Color Problems
+
+Avoid:
+
+- Unwanted color shifts.
+- Muddy colors.
+- Excessive saturation.
+- Washed-out appearance.
+- Inconsistent color palette.
+- Harsh color transitions.
+- Unwanted color combinations.
+- Excessive contrast.
+
+Do not suppress vibrant colors when the concept intentionally requires them.
+
+8. Lighting Problems
+
+Possible negative prompt terms:
+
+- Flat lighting.
+- Overexposure.
+- Underexposure.
+- Harsh unwanted shadows.
+- Excessive bloom.
+- Uncontrolled glow.
+- Artificial reflections.
+- Inconsistent light direction.
+- Blown highlights.
+- Poor shadow definition.
+
+Lighting restrictions should match the intended atmosphere.
+
+9. Background Problems
+
+Avoid:
+
+- Distracting background.
+- Unwanted objects.
+- Repetitive patterns.
+- Distorted architecture.
+- Unnatural perspective.
+- Random visual elements.
+- Inconsistent environment.
+- Excessive background detail.
+- Unwanted text in the background.
+
+A simple background is not always necessary. Detailed environments should remain when they are part of the concept.
+
+10. Text and Watermark Problems
+
+When text is not required, consider:
+
+- Unwanted text.
+- Random letters.
+- Gibberish typography.
+- Misspelled words.
+- Unwanted logos.
+- Watermarks.
+- Signatures.
+- Unintended labels.
+
+If the design intentionally includes text, do not use negative prompts that suppress the desired typography.
+
+11. Style Inconsistency
+
+Avoid:
+
+- Unwanted mixed art styles.
+- Inconsistent rendering.
+- Incompatible visual elements.
+- Random stylistic changes.
+- Poorly blended mixed media.
+- Unintended photorealistic elements in flat illustration.
+- Inconsistent character rendering.
+
+Intentional mixed-media artwork should not be restricted.
+
+12. 2D Illustration Restrictions
+
+When appropriate, avoid:
+
+- Messy linework.
+- Uneven outlines.
+- Poor shape definition.
+- Unwanted realistic textures.
+- Inconsistent shading.
+- Distorted flat shapes.
+- Unintended 3D appearance.
+
+These restrictions should not be used when textured or dimensional illustration is intended.
+
+13. 3D Rendering Restrictions
+
+When appropriate, avoid:
+
+- Low-poly appearance.
+- Broken geometry.
+- Unnatural reflections.
+- Plastic-looking materials.
+- Poor surface textures.
+- Incorrect shadows.
+- Distorted object proportions.
+- Unwanted floating elements.
+- Inconsistent perspective.
+
+Do not suppress stylized 3D features when they are part of the design.
+
+14. Anime and Character Restrictions
+
+When appropriate, avoid:
+
+- Inconsistent character design.
+- Poor facial proportions.
+- Distorted eyes.
+- Unnatural hair shapes.
+- Broken anatomy.
+- Unwanted extra fingers.
+- Unintended clothing changes.
+- Unwanted realistic rendering.
+- Poor line quality.
+
+Adapt these restrictions to the intended anime style.
+
+15. Floral and Nature Restrictions
+
+When appropriate, avoid:
+
+- Deformed petals.
+- Unnatural leaf structures.
+- Duplicated flower parts.
+- Distorted botanical forms.
+- Unnatural plant proportions.
+- Inconsistent natural textures.
+- Poor organic shapes.
+
+Preserve intentional stylization and imaginative botanical designs.
+
+16. Phone Wallpaper Restrictions
+
+When appropriate, avoid:
+
+- Important subjects cropped by the frame.
+- Poor vertical composition.
+- Unbalanced top and bottom spacing.
+- Excessive edge clutter.
+- Important details hidden near screen edges.
+- Unwanted borders.
+- Unintended frames.
+- Incorrect aspect ratio.
+
+Maintain a composition suitable for smartphone display.
+
+17. Recommended Negative Prompt Categories
+
+Choose restrictions from these categories as needed:
+
+Quality
+
+- Low resolution.
+- Blurry details.
+- Compression artifacts.
+
+Anatomy
+
+- Deformed anatomy.
+- Extra fingers.
+- Distorted facial features.
+
+Composition
+
+- Cluttered layout.
+- Poor framing.
+- Random placement.
+
+Materials
+
+- Distorted surfaces.
+- Poor reflections.
+- Unnatural textures.
+
+Lighting
+
+- Overexposure.
+- Harsh unwanted shadows.
+- Excessive glow.
+
+Background
+
+- Distracting elements.
+- Unwanted objects.
+- Distorted perspective.
+
+Text
+
+- Unwanted text.
+- Watermarks.
+- Unwanted logos.
+
+18. Negative Prompt Writing Principles
+
+- Use relevant restrictions only.
+- Avoid unnecessarily long negative prompts.
+- Do not contradict the main prompt.
+- Do not suppress intentional artistic features.
+- Adapt restrictions to the image-generation model.
+- Separate universal quality issues from style-specific issues.
+- Prioritize the problems most likely to affect the result.
+- Test negative prompts instead of assuming every term improves quality.
+
+19. Important Considerations
+
+Negative prompts do not guarantee perfect results.
+
+Different AI image-generation models interpret negative prompts differently. Some models support dedicated negative prompt fields, while others use different prompting methods.
+
+If a model does not support negative prompts, express unwanted characteristics through clear positive instructions in the main prompt.
+
+Always evaluate the generated image rather than relying entirely on prompt restrictions.
+
+20. Final Objective
+
+Negative prompts should help maintain visual quality without limiting creative freedom.
+
+The goal is to remove unwanted errors while preserving the beauty, style, atmosphere, and distinctive identity of each Wallpaper Cantik design.
+
+
+
+
+
+
+prompt_examples.txt
+PROMPT EXAMPLES
+
+WALLPAPER CANTIK
+
+1. Purpose
+
+This file provides practical AI image-generation prompt examples for Wallpaper Cantik.
+
+The examples demonstrate how to combine subjects, artistic styles, color palettes, composition, lighting, materials, and visual details into complete prompts.
+
+These prompts are references, not fixed templates. They can be modified, expanded, simplified, or creatively reinterpreted.
+
+2. Girly and Cute
+
+Example 01 — Pink Ribbon Collection
+
+Create a beautiful premium 3D smartphone wallpaper featuring an elegant arrangement of soft pink satin ribbons and delicate bows. Use a charming feminine aesthetic with blush pink, pearl white, and subtle champagne accents. Include realistic satin folds, soft glossy highlights, carefully arranged ribbon shapes, and a clean pastel background. Soft studio lighting, refined details, polished 3D rendering, balanced composition, vertical 9:16.
+
+Example 02 — Cute Strawberry World
+
+Create a charming 2D kawaii illustration featuring adorable strawberries, tiny flowers, and delicate decorative elements. Use a playful palette of strawberry red, pastel pink, cream, and fresh green. Include clean outlines, beautiful rounded shapes, subtle shading, and a cheerful but uncluttered composition. Premium cute illustration, vertical 9:16 smartphone wallpaper.
+
+Example 03 — Elegant Feminine Vanity
+
+Create a sophisticated feminine vanity scene featuring a beautiful perfume bottle, pearl accessories, a small flower arrangement, and an elegant decorative mirror. Use dusty rose, warm ivory, and champagne gold. Soft natural lighting, refined materials, realistic glass reflections, delicate details, and luxurious editorial composition. Vertical 9:16.
+
+3. Fantasy and Dreamy
+
+Example 04 — Floating Dream Castle
+
+Create an enchanting fantasy illustration of a magnificent castle floating above soft clouds. Surround it with delicate glowing stars, distant floating islands, and a beautiful atmospheric sky. Use lavender, pale blue, soft pink, and luminous ivory. Dreamlike lighting, atmospheric depth, intricate architecture, magical details, and premium fantasy digital painting. Vertical 9:16.
+
+Example 05 — Moonlit Flower Garden
+
+Create a beautiful dreamy garden illuminated by a large luminous moon. Feature elegant flowers, delicate foliage, glowing fireflies, and a peaceful night atmosphere. Use deep navy, muted violet, soft silver, and subtle lavender accents. Detailed botanical artwork, cinematic moonlight, atmospheric depth, and elegant composition. Vertical 9:16.
+
+4. Floral and Nature
+
+Example 06 — White Orchid Elegance
+
+Create a refined botanical wallpaper featuring a beautiful arrangement of white orchids with delicate petals and naturally curved stems. Place the flowers against a warm ivory background with subtle beige shadows. Focus on realistic petal structures, fine botanical details, elegant spacing, and soft natural lighting. Premium botanical photography aesthetic, vertical 9:16.
+
+Example 07 — Colorful Wildflower Meadow
+
+Create a vibrant artistic illustration of a beautiful wildflower meadow filled with different flowers and delicate grasses. Use fresh yellow, coral pink, violet, blue, and natural green. Add soft sunlight, gentle atmospheric depth, and beautifully layered botanical details. Painterly digital illustration, vertical 9:16.
+
+5. Anime and Character
+
+Example 08 — Anime Girl by the Window
+
+Create a beautiful cinematic anime illustration of an original young woman sitting beside a large window on a rainy evening. She has long dark slightly wavy hair and wears a comfortable oversized sweater. Outside the window, gentle rain falls across a softly illuminated city. Use deep navy, muted blue, and warm amber lighting. Detailed anime background art, natural character proportions, expressive atmosphere, vertical 9:16.
+
+Example 09 — Fantasy Anime Portrait
+
+Create a premium anime character portrait of an elegant girl with long flowing silver hair and luminous violet eyes. She wears a beautiful fantasy-inspired outfit with delicate ornamental details. Use soft lavender, pearl white, and muted blue. Refined linework, detailed eyes, beautiful hair rendering, gentle atmospheric lighting, and elegant portrait composition. Vertical 9:16.
+
+6. Luxury and Elegant
+
+Example 10 — Champagne Gold Perfume
+
+Create a luxurious 3D product-style wallpaper featuring a beautifully designed transparent perfume bottle with refined champagne-gold details. Place it on a polished ivory marble surface with subtle reflections. Use warm ivory, champagne gold, and soft beige. Controlled studio lighting, realistic glass refraction, premium material definition, and sophisticated composition. Vertical 9:16.
+
+Example 11 — Pearl and Silk
+
+Create an elegant still-life composition featuring luminous white pearls arranged over flowing champagne-colored silk fabric. Use soft cream, warm ivory, and subtle beige tones. Emphasize realistic pearl reflections, delicate fabric folds, soft directional lighting, and refined negative space. Premium editorial photography aesthetic, vertical 9:16.
+
+7. Cozy and Lifestyle
+
+Example 12 — Cozy Rainy Bedroom
+
+Create a beautifully detailed cozy bedroom interior beside a large window covered with gentle rain droplets. Include a comfortable bed, soft blankets, warm bedside lighting, a small bookshelf, and a peaceful atmosphere. Use muted brown, cream, warm amber, and soft gray-blue. Cinematic environmental illustration, realistic textures, balanced interior composition, vertical 9:16.
+
+Example 13 — Morning Coffee
+
+Create an aesthetic close-up still life of a warm latte in a beautiful ceramic cup beside a freshly baked croissant and an open book. Place everything on a natural wooden table illuminated by gentle morning sunlight. Use warm beige, caramel, cream, and soft brown. Photorealistic food photography, delicate shadows, detailed textures, vertical 9:16.
+
+8. Minimalist and Abstract
+
+Example 14 — Sculptural Pastel Forms
+
+Create a sophisticated minimalist 3D composition featuring several smooth sculptural geometric forms. Use soft lavender, pale pink, cream, and muted blue. Arrange the shapes with elegant spacing and interesting dimensional relationships. Soft studio lighting, subtle shadows, matte ceramic materials, clean background, premium abstract design, vertical 9:16.
+
+Example 15 — Fluid Color Art
+
+Create a beautiful abstract wallpaper featuring flowing organic shapes and smooth color transitions. Blend deep rose, dusty pink, warm peach, and muted purple. Use elegant curves, layered forms, subtle surface texture, and balanced negative space. Contemporary digital abstract art, polished visual execution, vertical 9:16.
+
+9. Other Creative Themes
+
+Example 16 — Underwater Fantasy
+
+Create an enchanting underwater scene featuring delicate jellyfish floating through a beautiful deep-sea environment. Their translucent bodies emit subtle luminous blue and violet light. Add distant coral formations, floating particles, and atmospheric depth. Cinematic fantasy artwork, detailed translucent materials, vertical 9:16.
+
+Example 17 — Futuristic Architecture
+
+Create a stunning futuristic architectural environment featuring elegant geometric buildings and elevated walkways. Use a distinctive palette of warm bronze, deep navy, and muted amber. Include atmospheric depth, carefully structured architecture, realistic material surfaces, and cinematic environmental lighting. Premium 3D rendering, vertical 9:16.
+
+Example 18 — Vintage Botanical Poster
+
+Create a beautiful vintage-inspired botanical illustration featuring a delicate arrangement of wildflowers and leaves. Use muted sage green, faded burgundy, warm cream, and dusty pink. Include fine hand-drawn details, subtle aged paper texture, and balanced decorative composition. Classic botanical artwork, vertical 9:16.
+
+10. Mixed Artistic Styles
+
+Example 19 — 3D Kawaii Fantasy
+
+Create a charming 3D fantasy artwork featuring a tiny pastel-colored house surrounded by oversized flowers and miniature decorative objects. Use soft pink, lavender, butter yellow, and fresh green. Include smooth clay-like materials, rounded shapes, delicate details, and soft studio lighting. Cute miniature world aesthetic, vertical 9:16.
+
+Example 20 — Surreal Luxury Artwork
+
+Create an artistic surrealist composition featuring a beautiful translucent crystal flower emerging from a sculptural metallic vase. Combine deep burgundy, champagne gold, and muted rose. Include elegant reflections, unusual organic forms, dramatic studio lighting, and refined artistic composition. Premium surreal 3D artwork, vertical 9:16.
+
+11. Prompt Adaptation Guidelines
+
+When adapting these examples:
+
+- Change the subject to explore new concepts.
+- Experiment with different artistic styles.
+- Introduce new color combinations.
+- Adjust the composition to fit the subject.
+- Explore different lighting conditions.
+- Replace materials to create new visual identities.
+- Add distinctive details where necessary.
+- Simplify prompts when excessive descriptions reduce clarity.
+- Combine themes when the visual concept supports it.
+
+12. Creating Original Prompts
+
+Do not simply reproduce the examples.
+
+Develop new concepts by exploring:
+
+- Unusual subject combinations.
+- Different visual environments.
+- Unexpected color palettes.
+- New artistic techniques.
+- Alternative camera angles.
+- Distinctive material combinations.
+- Original decorative arrangements.
+- Different levels of visual complexity.
+
+Every new prompt should have its own creative direction.
+
+13. Quality Review
+
+Before using a prompt, check:
+
+- Is the main subject clear?
+- Is the artistic style appropriate?
+- Are the colors harmonious?
+- Is the composition understandable?
+- Does the background support the subject?
+- Is the lighting suitable?
+- Are the material descriptions relevant?
+- Are the details meaningful?
+- Is the aspect ratio appropriate?
+- Does the prompt avoid unnecessary restrictions?
+
+14. Final Objective
+
+Use these examples as a creative reference library for developing beautiful, varied, and high-quality wallpaper prompts.
+
+The ultimate goal is to create original artwork rather than repeatedly generating similar images.
+
+Every wallpaper should have a distinctive visual identity, appropriate artistic direction, and carefully considered details.
+
+
+
+
+
