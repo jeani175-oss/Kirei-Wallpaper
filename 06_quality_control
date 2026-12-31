@@ -1,0 +1,254 @@
+visual_checklist.txt
+VISUAL CHECKLIST
+
+1. Overall Visual Appearance
+
+- [ ] The wallpaper looks visually attractive and professionally designed.
+- [ ] The artwork has a clear visual identity.
+- [ ] The selected art style is consistent throughout the image.
+- [ ] The design feels intentional rather than randomly generated.
+- [ ] The overall appearance matches the intended theme.
+- [ ] The image does not look unfinished or visually awkward.
+
+2. Composition and Layout
+
+- [ ] The main subject is clearly recognizable.
+- [ ] The composition feels balanced.
+- [ ] Important elements have enough visual space.
+- [ ] The background supports the main subject.
+- [ ] Decorative elements do not overwhelm the design.
+- [ ] There are no unnecessary empty or overcrowded areas.
+- [ ] The composition fits the intended aspect ratio.
+- [ ] Important details are not accidentally cropped.
+
+3. Color and Visual Harmony
+
+- [ ] The color palette suits the theme.
+- [ ] Colors work well together.
+- [ ] Saturation and contrast are properly balanced.
+- [ ] Foreground and background are visually distinguishable.
+- [ ] Lighting does not create unwanted color inconsistencies.
+- [ ] The image does not contain distracting color artifacts.
+
+4. Lighting and Atmosphere
+
+- [ ] Lighting supports the intended mood.
+- [ ] Highlights and shadows look consistent.
+- [ ] Light sources have believable or intentional placement.
+- [ ] The atmosphere matches the selected visual direction.
+- [ ] Glowing effects are controlled and not excessive.
+- [ ] The image does not look flat unless flatness is intentional.
+
+5. Subject and Object Quality
+
+- [ ] Characters and objects have correct proportions.
+- [ ] Faces and expressions look natural or intentionally stylized.
+- [ ] Hands, fingers, and limbs are properly formed.
+- [ ] Hair, clothing, and accessories are well-defined.
+- [ ] Objects have consistent shapes and structures.
+- [ ] No unwanted duplicate or distorted elements are visible.
+- [ ] Perspective and spatial relationships are consistent.
+
+6. Detail and Texture
+
+- [ ] Important details are sharp and readable.
+- [ ] Textures match the selected art style.
+- [ ] Edges and outlines are clean.
+- [ ] Gradients and transitions appear smooth.
+- [ ] Fine details do not create unnecessary visual noise.
+- [ ] No obvious pixelation, blur, or compression artifacts are present.
+
+7. Style Consistency
+
+- [ ] The artwork maintains a consistent visual language.
+- [ ] Rendering techniques suit the selected style.
+- [ ] Materials and textures look appropriate.
+- [ ] Decorative effects do not conflict with the main design.
+- [ ] The image does not contain accidental mixtures of incompatible styles.
+
+8. Wallpaper Usability
+
+- [ ] The image works well as a phone wallpaper.
+- [ ] The main subject remains visible on a smartphone screen.
+- [ ] Important areas are not hidden by likely interface elements.
+- [ ] The composition remains attractive at normal screen size.
+- [ ] The image is not excessively busy for everyday wallpaper use.
+
+9. Unwanted Elements
+
+- [ ] No unwanted text is present.
+- [ ] No random letters or symbols are visible.
+- [ ] No unwanted logos or watermarks are present.
+- [ ] No strange objects appear in the background.
+- [ ] No visible AI generation defects remain.
+- [ ] No distracting visual inconsistencies remain.
+
+10. Visual Approval
+
+Before approving the wallpaper, evaluate the complete image rather than checking individual details alone.
+
+- [ ] The artwork looks polished.
+- [ ] The design has a clear focal point.
+- [ ] The colors and atmosphere work together.
+- [ ] The composition feels complete.
+- [ ] The image meets the intended quality standard.
+- [ ] The wallpaper is ready for final review.
+
+Evaluation Result
+
+PASS: The wallpaper meets the visual requirements and can proceed to final review.
+
+NEEDS REVISION: Minor visual problems need correction before approval.
+
+REJECT: Major defects or design problems require regeneration or substantial improvement.
+
+Final Principle
+
+A wallpaper should not pass quality control simply because it looks attractive at first glance.
+
+Evaluate its composition, details, consistency, usability, and overall visual quality. Every approved wallpaper should feel deliberate, polished, and ready for use.
+
+
+
+
+
+
+
+final_review.txt
+FINAL REVIEW
+
+1. Final Review Purpose
+
+The final review is the last quality assessment before a wallpaper is approved.
+
+Its purpose is to ensure that the finished artwork:
+
+- Meets the project's visual standards.
+- Matches the intended creative direction.
+- Has no major visual defects.
+- Uses the correct output format.
+- Is ready for its intended use.
+
+Evaluate the complete result, not just its individual details.
+
+2. Creative Direction Review
+
+- [ ] The final artwork matches the intended concept.
+- [ ] The theme is clear and recognizable.
+- [ ] The selected art style suits the subject.
+- [ ] The color palette supports the concept.
+- [ ] The lighting and atmosphere are appropriate.
+- [ ] The design has its own visual identity.
+- [ ] The result does not feel unnecessarily generic.
+
+3. Visual Quality Review
+
+- [ ] The main subject looks polished.
+- [ ] The composition is balanced and intentional.
+- [ ] Important details are clear.
+- [ ] Colors are harmonious.
+- [ ] Lighting and shadows are consistent.
+- [ ] Textures and materials look appropriate.
+- [ ] No obvious AI-generated defects remain.
+- [ ] No distracting visual artifacts are present.
+
+4. Wallpaper Usability Review
+
+- [ ] The image fits the intended wallpaper format.
+- [ ] The aspect ratio is correct.
+- [ ] The main subject is positioned appropriately.
+- [ ] Important details remain visible on a phone screen.
+- [ ] The design works as a practical everyday wallpaper.
+- [ ] The image looks good at normal viewing size.
+
+5. Technical Review
+
+- [ ] Resolution meets the required standard.
+- [ ] Image dimensions are correct.
+- [ ] Sharpness and clarity are acceptable.
+- [ ] There are no noticeable compression artifacts.
+- [ ] The export format is appropriate.
+- [ ] The final file opens correctly.
+- [ ] The image has not been unintentionally distorted or cropped.
+
+6. Originality and Variety Review
+
+- [ ] The design has a distinct visual identity.
+- [ ] It does not unnecessarily repeat previous concepts.
+- [ ] The composition is not overly dependent on common AI-generated patterns.
+- [ ] Decorative elements serve a clear visual purpose.
+- [ ] The design offers something interesting or memorable.
+- [ ] Repeated themes still have meaningful visual variation.
+
+When creating a collection, evaluate both individual wallpaper quality and overall collection diversity.
+
+7. Final Decision
+
+Choose one of the following results:
+
+APPROVED
+
+The wallpaper meets the required standards.
+
+No significant revisions are necessary. The image is ready for final use, delivery, or publication.
+
+APPROVED WITH MINOR NOTES
+
+The wallpaper is already usable, but small improvements may enhance its quality.
+
+Record the suggested improvements for possible future refinement.
+
+NEEDS REVISION
+
+The artwork has noticeable problems that should be corrected before approval.
+
+Identify the specific issues and revise the image.
+
+REJECTED
+
+The artwork does not meet the project's quality standards.
+
+Regenerate the image or develop a substantially different concept.
+
+8. Revision Guidelines
+
+When a wallpaper needs revision:
+
+1. Identify the exact problem.
+2. Determine whether it is a composition, style, color, detail, or technical issue.
+3. Preserve elements that are already successful.
+4. Modify only what needs improvement when possible.
+5. Review the revised result again.
+
+Avoid making unnecessary changes that reduce the quality of an already successful design.
+
+9. Final Approval Principle
+
+A wallpaper should be approved based on its overall quality, not merely because it follows the prompt.
+
+The final result should demonstrate:
+
+- Strong visual appeal.
+- Clear artistic direction.
+- Consistent design execution.
+- Good technical quality.
+- Practical wallpaper usability.
+- A polished and complete appearance.
+
+10. Project Quality Standard
+
+The goal is not to make every wallpaper look identical or follow one fixed aesthetic.
+
+Different concepts may require different colors, art styles, compositions, lighting, and visual techniques.
+
+Maintain consistent quality standards while allowing creative freedom.
+
+Every wallpaper should be judged according to how successfully it executes its own concept.
+
+Final Standard: High-quality execution, creative variety, and a visually satisfying result.
+
+
+
+
+
+
